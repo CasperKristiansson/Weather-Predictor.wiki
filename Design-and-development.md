@@ -6,3 +6,9 @@
 * ...
 ## Development
 * Webpage will be developed in Javascript, HTML and CSS.
+### Suggestions
+* ...
+## Responsibilites
+* Fredrik Lundström, webpage
+* Not decided yet
+
