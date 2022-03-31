@@ -9,6 +9,6 @@
 ### Suggestions
 * ...
 ## Responsibilites
-* Fredrik Lundström, webpage
+* Fredrik Lundström, webpage (example)
 * Not decided yet
 
