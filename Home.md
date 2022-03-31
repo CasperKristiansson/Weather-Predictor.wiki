@@ -5,7 +5,9 @@
 ## Chapters
 * [Project Definition](https://github.com/CasperKristiansson/Weather-Predictor/wiki/Project-Definition)
 * [Vision](https://github.com/CasperKristiansson/Weather-Predictor/wiki/Vision)
+* [Architecture](https://github.com/CasperKristiansson/Weather-Predictor/wiki/Architecture)
 * [Design and development plan](https://github.com/CasperKristiansson/Weather-Predictor/wiki/Design-and-development)
+* [Test plan](https://github.com/CasperKristiansson/Weather-Predictor/wiki/Test-plan)
 * [Requirement](https://github.com/CasperKristiansson/Weather-Predictor/wiki/Requirement)
 ## Iterations
 * [Iteration 1](https://github.com/CasperKristiansson/Weather-Predictor/wiki/Iteration-1)
