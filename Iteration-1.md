@@ -1,6 +1,4 @@
-# Introduction
-## Goal
+# Introduction / Goal
 The goal of the first iteration is to structure and plan the project and its tasks. This includes documents, the goal with the project and how the group will complete the project. When this iteration is done the group shall have a concrete plan for how the product and the project will be completed.
-# Scope
-## Purpose and Theme
+# Purpose
 The purpose of the first iteration is to come up with an idea for what the project should be. Therefore the theme of this iteration will include mostly planning and creating the project definition and vision.  This iteration includes creating a plan for the upcoming project. The plan consists of several parts i.e a project plan, vision document, lucid chart, and user cases for the product. 
