@@ -1,4 +1,4 @@
-[Presentation](https://docs.google.com/presentation/d/1AZJgTU6cukxN7_C4_zRE38xex5KMdt9ZKu_lMdL9xqs/
+[Presentation](https://docs.google.com/presentation/d/1AZJgTU6cukxN7_C4_zRE38xex5KMdt9ZKu_lMdL9xqs/)
 # Introduction / Goal
 The goal of the first iteration is to structure and plan the project and its tasks. This includes documents, the goal with the project and how the group will complete the project. When this iteration is done the group shall have a concrete plan for how the product and the project will be completed.
 # Purpose
