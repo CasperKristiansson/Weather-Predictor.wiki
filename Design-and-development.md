@@ -6,6 +6,7 @@
 * ...
 ## Development
 * Webpage will be developed in Javascript, HTML and CSS.
+* Server will be developed in Python.
 ### Suggestions
 * ...
 ## Responsibilites
