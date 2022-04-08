@@ -1,1 +1,1 @@
-Architecture
+![architecture](https://github.com/CasperKristiansson/Weather-Predictor/blob/main/wiki-files/designpattern.png)
