@@ -11,3 +11,4 @@
 * [Requirement](https://github.com/CasperKristiansson/Weather-Predictor/wiki/Requirement)
 ## Iterations
 * [Iteration 1](https://github.com/CasperKristiansson/Weather-Predictor/wiki/Iteration-1)
+* [Iteration 2](https://github.com/CasperKristiansson/Weather-Predictor/wiki/Iteration-2)
