@@ -8,7 +8,8 @@
 * ...
 ## Development
 * Webpage will be developed in Javascript, HTML and CSS.
-* Server will be developed in Python.
+* Machine Learning will be built with python.
+* Server will be built with Java.
 ### Suggestions
 * ...
 ## Responsibilites
