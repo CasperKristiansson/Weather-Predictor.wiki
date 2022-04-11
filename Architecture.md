@@ -1,2 +1,2 @@
-* [Link to design pattern](https://lucid.app/lucidchart/90f4e9e6-16a0-404c-ba41-913e609bc546/edit?page=0_0&invitationId=inv_509cb243-0b4c-4063-8b7e-0743ceaccc53#)
+* [Link to System Architecture](https://lucid.app/lucidchart/90f4e9e6-16a0-404c-ba41-913e609bc546/edit?page=0_0&invitationId=inv_509cb243-0b4c-4063-8b7e-0743ceaccc53#)
 ![architecture](https://github.com/CasperKristiansson/Weather-Predictor/blob/main/wiki-files/designpattern.png)
