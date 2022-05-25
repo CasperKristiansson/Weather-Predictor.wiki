@@ -1,5 +1,3 @@
-# Iteration 4
-
 ## Iteration Plan
 https://docs.google.com/document/d/1A_-xklnep8WYzyxgta5i5J9fMETa0j9z/edit?usp=sharing&ouid=105712732762355947213&rtpof=true&sd=true
 
