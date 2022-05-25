@@ -35,14 +35,14 @@
 An Essential Unified Process Document
 
 Introduction
-1. ## ***Document Purpose***
+1.  ***Document Purpose***
 The primary objectives of the React Website Test Case are to provide a specification of all aspects of this test case including:
 
 - Purpose and scope of the test case
 - Test inputs and outputs
 - Test procedures and constraints
 - Expected outcome and associated evaluation criteria.
-  1. ## ***Document Scope***
+  1.  ***Document Scope***
 The scope of this document is limited to consideration of:
 
 - Documentation of this specific test case.
@@ -51,7 +51,7 @@ This scope of this document does not include consideration of:
 
 - Other test cases, except to define the dependencies this test case
 - Test results relating to test executions that utilize this test case.
-  1. ## ***Document Overview***
+  1.  ***Document Overview***
 This document contains the following sections:
 
 - **Identification** **and Coverage**
@@ -64,15 +64,15 @@ This document contains the following sections:
 - **Dependencies** – dependencies that exist between this test case and other test cases, including predecessor cases that must be executed prior to this test case
 - **Outcome** – the expected outcome (Pass or Fail) and the criteria for objectively assessing the actual outcome.
 - **References** – provides full reference details for all documents, white papers and books referenced by this document.
-1. # **Identification and Coverage**
-   1. ## ***Identification***
+1.  **Identification and Coverage**
+   1.  ***Identification***
 This section provides headline information that uniquely identifies the Test Case.
 
 |**Test Case Identifier**|1|
 | :- | :- |
 |**Test Case Name**|React website |
 |**Test Case Purpose**|To test the website and figure out if the website is working as expected|
-1. ## ***Coverage***
+1.  ***Coverage***
 The table below specifies the scope coverage for the test case in terms of:
 
 - Scope Type – type of scope item, such as Use-Case Flow, Supplementary Requirement, Subsystem, Component etc.
@@ -100,7 +100,7 @@ The table below specifies the scope coverage for the test case in terms of:
 |View|statistics|Calculates average, min and max values for temperature, humidity and air pressure correctly.|
 |Component|SMHIstats|Renders the component as expected.|
 |View|contactUs|Renders the component as expected.|
-1. # **Input Specifications**
+1.  **Input Specifications**
 The input data for these tests uses fake data in order to see if the correct data is shown at the right place. There is a small amount of logic in this component, which makes the testing superficial.
 
 This section contains a full specification of the test input data.
@@ -126,7 +126,7 @@ This section contains a full specification of the test input data.
 |statistics|Two objects each of which contain values for temperature, air pressure and humidity and then a third object that contains all statistics that are expected to be generated to simulate the statistics page.|Calculates average, min and max values for temperature, humidity and air pressure correctly.|
 |SMHIstats|A DOM element as a render target.|Renders the component as expected.|
 |ContactUs|none|Renders the start page as expected|
-1. # **Output Specifications**
+1.  **Output Specifications**
 Fake data is used as the expected outcome and compared to the input to see if the data matches and that correct data has been generated. For this, small data samples are used and created manually so that it is easy to verify that minimum, maximum, average values etc are correctly calculated.
 
 This section contains a full specification of all expected test output data.
@@ -154,38 +154,38 @@ This section contains a full specification of all expected test output data.
 |statistics|A result of the calculations. The unit test compares the expected result to the actual result.|Calculates average, min and max values for temperature, humidity and air pressure correctly.|
 |SMHIstats|true|Renders the component as expected.|
 |contactUs|true|Renders the component as expected.|
-1. # **Constraints**
+1.  **Constraints**
 This section details any constraints that apply to the execution of the test case including:
 
 - Environmental Needs – physical environment requirements and constraints
 - Applicable Releases – releases to which the Test Case should or should not be applied
 - Preconditions – the state that the system must be in prior to the execution of this test case, including preloaded test data and reference data requirements
 - Postconditions – the state that the system will be left in once the test case has executed, including conditions necessary for successor test cases to be executed.
-  1. ## ***Environmental Needs***
+  1.  ***Environmental Needs***
 In order to test the component we need to implement a testing environment. For this particular test we choose to use React Testing Library[1] and Jest[2]. These will be installed into our project folder that's hosted on GitHub. The website should be hosted on Azure and some manual tests could be executed, such as routing and design.
-1. ## ***Applicable Releases***
+1.  ***Applicable Releases***
 A deploy pipeline should be implemented on Azure in order to run the tests before each deployment. This will make sure that the website works to its full capacity before a new update is released. 
-1. ## ***Preconditions***
+1.  ***Preconditions***
 All should be pre-loaded with testing data in the GitHub repository before each release. The preconditions and inputs will be following the Arrange Act Assert pattern for these unit tests, as described by JeffGrigg: The unit tests will first arrange all necessary preconditions, then act on the object or method under test and then assert that the expected result have occured [3].
 
 Before each test a container will be created which the component will be attached to. In most of the tests they’re attached to a “div”. After this the tests will be executed and then the assertion will be checked. 
 
 In some cases data is created manually to be compared to the result and see if the correct data is produced.
-1. ## ***Postconditions***
+1.  ***Postconditions***
 When each test has passed the website is considered as ready for release, which will trigger the deploy stage of the pipeline.
 
 After each test the attached component will be unmounted and removed.
-1. # **Test Procedure**
+1.  **Test Procedure**
 This section details the procedure that must be followed to execute the test case, including the required execution steps, control points and observation points.
-1. # **Dependencies**
-   1. ## ***Predecessors***
+1.  **Dependencies**
+   1.  ***Predecessors***
 The table below lists all the Test Cases that must be run prior to this test case and specifies the nature of the dependency that exists between this test case and each predecessor test case.
 
 |**Test Case ID**|**Test Case Name**|**Dependency**|
 | :- | :- | :- |
 |none|none|none|
 There are no tests that are predecessor to any successors
-1. ## ***Successors***
+1.  ***Successors***
 The table below lists all the Test Cases that must be run after this test case and specifies the nature of the dependency that exists between this test case and each successor test case.
 
 |**Test Case ID**|**Test Case Name**|**Dependency**|
@@ -194,9 +194,9 @@ The table below lists all the Test Cases that must be run after this test case a
 There are no tests that are predecessor to any successors
 
 1. **Outcome**
-   1. ## ***Expected outcome***
+   1.  ***Expected outcome***
 After each test has been executed we expect all tests to pass their assertions.
-1. ## ***Evaluation Criteria***
+1.  ***Evaluation Criteria***
 When a test fails, the site won't be deployed and we need to investigate why the test failed. Is it wrong with the test or the function tested?
 
 **Appendix A - References**
@@ -225,15 +225,15 @@ Use this section to give full reference details for all documents, white papers 
 |12/04/2022|1.0|Casper Kristiansson|First draft|
 |25/05/2022|1.1|Casper Kristiansson|Fix formating and update tables|
 
-1. # **Introduction**
-   1. ## ***Document Purpose***
+1.  **Introduction**
+   1.  ***Document Purpose***
 The primary objectives of the React Website Test Case are to provide a specification of all aspects of this test case including:
 
 - Purpose and scope of the test case
 - Test inputs and outputs
 - Test procedures and constraints
 - Expected outcome and associated evaluation criteria.
-  1. ## ***Document Scope***
+  1.  ***Document Scope***
 The scope of this document is limited to consideration of:
 
 - Documentation of this specific test case.
@@ -242,7 +242,7 @@ This scope of this document does not include consideration of:
 
 - Other test cases, except to define the dependencies this test case
 - Test results relating to test executions that utilize this test case.
-  1. ## ***Document Overview***
+  1.  ***Document Overview***
 This document contains the following sections:
 
 - **Identification** **and Coverage**
@@ -255,15 +255,15 @@ This document contains the following sections:
 - **Dependencies** – dependencies that exist between this test case and other test cases, including predecessor cases that must be executed prior to this test case
 - **Outcome** – the expected outcome (Pass or Fail) and the criteria for objectively assessing the actual outcome.
 - **References** – provides full reference details for all documents, white papers and books referenced by this document.
-1. # **Identification and Coverage**
-   1. ## ***Identification***
+1.  **Identification and Coverage**
+   1.  ***Identification***
 This section provides headline information that uniquely identifies the Test Case.
 
 |**Test Case Identifier**|2|
 | :- | :- |
 |**Test Case Name**|Predictions|
 |**Test Case Purpose**|To test and make sure that all of the different components work as they should. This includes the components for creating the predictions and the components for establishing a connection to the database and uploading data.|
-1. ## ***Coverage***
+1.  ***Coverage***
 The table below specifies the scope coverage for the test case in terms of:
 
 - Scope Type – type of scope item, such as Use-Case Flow, Supplementary Requirement, Subsystem, Component etc.
@@ -282,7 +282,7 @@ The table below specifies the scope coverage for the test case in terms of:
 |Component|time\_series\_forecasting|Test if a function is able to split data into the correct format (train, validation and test dataframe, time\_series).|
 |Component|auto\_regression|Test if a model is able to predict data|
 |Component|multi\_recurrent|Test if a model is able to predict data|
-1. # **Input Specifications**
+1.  **Input Specifications**
 This section contains a full specification of the test input data.
 
 |**Scope Item**|**Input**|
@@ -297,7 +297,7 @@ This section contains a full specification of the test input data.
 |time\_series\_forecasting|Weather (pandas dataframe)|
 |auto\_regression|Window (custom object), num\_features (input width, int)|
 |multi\_recurrent|Window (custom object), num\_features (input width, int)|
-1. # **Output Specifications**
+1.  **Output Specifications**
 This section contains a full specification of all expected test output data.
 
 
@@ -313,44 +313,44 @@ This section contains a full specification of all expected test output data.
 |time\_series\_forecasting|Train set (dataframe),Validation set (dataframe), Test set (dataframe), Num Features (int), Column Indices (int), Time Series (datetime dataframe)|
 |auto\_regression|Prediction success rate validation set (float), Prediction success rate test set (float)|
 |multi\_recurrent|Prediction success rate validation set (float), Prediction success rate test set (float)|
-1. # **Constraints**
+1.  **Constraints**
 This section details any constraints that apply to the execution of the test case including:
 
 - Environmental Needs – physical environment requirements and constraints
 - Applicable Releases – releases to which the Test Case should or should not be applied
 - Preconditions – the state that the system must be in prior to the execution of this test case, including preloaded test data and reference data requirements
 - Postconditions – the state that the system will be left in once the test case has executed, including conditions necessary for successor test cases to be executed.
-  1. ## ***Environmental Needs***
+  1.  ***Environmental Needs***
 In this case the tests have no physical environment requirements or constraints. The tests due need to have the Microsoft Azure database to be online, local data exists and that the prediction model exists.
-1. ## ***Applicable Releases***
+1.  ***Applicable Releases***
 Because these tests will only test the back-end part of the code no development pipeline has been set up. In most cases a development pipeline where specific tests are being run before new versions of the program is released is important. 
-1. ## ***Preconditions***
+1.  ***Preconditions***
 Nearly every test that has been mentioned above has some preconditions that need to happen before the actual test of the method happens. For example, in order to test the GetLatestWeather the method needs to have established a new DownloadCurrentWeather object and initiate a new database connection. Other tests like get\_prediction need to have the model and past weather data to be loaded in beforehand.
-1. ## ***Postconditions***
+1.  ***Postconditions***
 All of the tests have their own postconditions. This means that the tests are set up so that when they are done testing the system they will reset it back to its initial state. For example the test which tries to write a weather object to CSV. Before the function is being run the test will write the current data in the CSV file to an object, test the function and then write back the initial CSV data to the file again.
-1. # **Test Procedure**
+1.  **Test Procedure**
 This section details the procedure that must be followed to execute the test case, including the required execution steps, control points and observation points.
 
 Most tests are using assertion to check if a function's output is correct. But in some cases if a function does not return a value, the function simply tests if the function can be run without giving an error. The tests that have this structure are for example SaveCSV.
-1. # **Dependencies**
-   1. ## ***Predecessors***
+1.  **Dependencies**
+   1.  ***Predecessors***
 The table below lists all the Test Cases that must be run prior to this test case and specifies the nature of the dependency that exists between this test case and each predecessor test case.
 
 |**Test Case ID**|**Test Case Name**|**Dependency**|
 | :- | :- | :- |
 |None|None|None|
 There exists no tests that require any other test to be run prior to it.
-1. ## ***Successors***
+1.  ***Successors***
 The table below lists all the Test Cases that must be run after this test case and specifies the nature of the dependency that exists between this test case and each successor test case.
 
 |**Test Case ID**|**Test Case Name**|**Dependency**|
 | :- | :- | :- |
 |None|None|None|
 There exists no tests that require any other test to be run after it.
-1. # **Outcome**
-   1. ## ***Expected outcome***
+1.  **Outcome**
+   1.  ***Expected outcome***
 The expected outcome of running the tests is that all assertions are correct and that no method receives an error when executing.
-1. ## ***Evaluation Criteria***
+1.  ***Evaluation Criteria***
 If the tests would fail for “x” reason the developer, me, will use the information logged in the test framework to try and figure out what is wrong with it. Because the test is only being run manually it will be easier to try and directly try to fix the corresponding methods that were tested.
 
 **Appendix A - References**
@@ -375,15 +375,15 @@ Use this section to give full reference details for all documents, white papers 
 |20/04/2022|1.1|Fredrik Lundström|Described all tests|
 |25/05/2022|1.2|Fredrik Lundström|Made some changes|
 
-1. # **Introduction**
-   1. ## ***Document Purpose***
+1.  **Introduction**
+   1.  ***Document Purpose***
 The primary objectives of the React Website Test Case are to provide a specification of all aspects of this test case including:
 
 - Purpose and scope of the test case
 - Test inputs and outputs
 - Test procedures and constraints
 - Expected outcome and associated evaluation criteria.
-  1. ## ***Document Scope***
+  1.  ***Document Scope***
 The scope of this document is limited to consideration of:
 
 - Documentation of this specific test case.
@@ -392,7 +392,7 @@ This scope of this document does not include consideration of:
 
 - Other test cases, except to define the dependencies this test case
 - Test results relating to test executions that utilize this test case.
-  1. ## ***Document Overview***
+  1.  ***Document Overview***
 This document contains the following sections:
 
 - **Identification** **and Coverage**
@@ -405,15 +405,15 @@ This document contains the following sections:
 - **Dependencies** – dependencies that exist between this test case and other test cases, including predecessor cases that must be executed prior to this test case
 - **Outcome** – the expected outcome (Pass or Fail) and the criteria for objectively assessing the actual outcome.
 - **References** – provides full reference details for all documents, white papers and books referenced by this document.
-1. # **Identification and Coverage**
-   1. ## ***Identification***
+1.  **Identification and Coverage**
+   1.  ***Identification***
 This section provides headline information that uniquely identifies the Test Case.
 
 |**Test Case Identifier**|3|
 | :- | :- |
 |**Test Case Name**|REST API Test|
 |**Test Case Purpose**|Test so that the REST API returns correct values from the database.|
-1. ## ***Coverage***
+1.  ***Coverage***
 The table below specifies the scope coverage for the test case in terms of:
 
 - Scope Type – type of scope item, such as Use-Case Flow, Supplementary Requirement, Subsystem, Component etc.
@@ -428,46 +428,46 @@ The table below specifies the scope coverage for the test case in terms of:
 |Component|get7DaysAhead|Test the Integration layer so that it returns the forecast weather correctly.|
 |Component|getCurrentWeather|Test the Integration layer so that it returns the current weather correctly.|
 ||||
-1. # **Input Specifications**
+1.  **Input Specifications**
 The input data for testing the controller layer and the integration layer is taken from the WeatherBrain database using SQL queries. Input data for testing the model are expected variables chosen by the tester.
-1. # **Output Specifications**
+1.  **Output Specifications**
 The test output data is shown in the VS Code Testing window [2]. If a test fails or passes it is shown to the tester in the VS Code Testing window [2]. If a test fails the error is also shown for debugging. When testing the Controller and Integration layer the expected outputs are day model objects. When testing the Model layer the expected outputs are the day objects values.
-1. # **Constraints**
+1.  **Constraints**
 This section details any constraints that apply to the execution of the test case including:
 
 - Environmental Needs – physical environment requirements and constraints
 - Applicable Releases – releases to which the Test Case should or should not be applied
 - Preconditions – the state that the system must be in prior to the execution of this test case, including preloaded test data and reference data requirements
 - Postconditions – the state that the system will be left in once the test case has executed, including conditions necessary for successor test cases to be executed.
-  1. ## ***Environmental Needs***
+  1.  ***Environmental Needs***
 There are no physical environment requirements and constraints required for performing the tests for the REST API application.
-1. ## ***Applicable Releases***
+1.  ***Applicable Releases***
 The Test Case should always be applied before deployment. Since this is a backend application and is not part of the deployment pipeline it is tested by the tester before manual deployment.
-1. ## ***Preconditions***
+1.  ***Preconditions***
 The system does not have to be in any particular state for these tests to be performed. The only conditions required are that the database is running so that a connection can be made.
-1. ## ***Postconditions***
+1.  ***Postconditions***
 Since the REST API application does not alter the database in any way it does not leave the system in another state than it began with.
-1. # **Test Procedure**
+1.  **Test Procedure**
 The test procedure is very simple since the tests are done using Java JUnit [1] and the VS Code testing window [2]. JUnit uses assertion tests to assert that some values or objects are equal [1]. It also tests that the functions involved can be runned without throwing errors [1]. 
-1. # **Dependencies**
-   1. ## ***Predecessors***
+1.  **Dependencies**
+   1.  ***Predecessors***
 The table below lists all the Test Cases that must be run prior to this test case and specifies the nature of the dependency that exists between this test case and each predecessor test case.
 
 |**Test Case ID**|**Test Case Name**|**Dependency**|
 | :- | :- | :- |
 |None|None|None|
 ||||
-1. ## ***Successors***
+1.  ***Successors***
 The table below lists all the Test Cases that must be run after this test case and specifies the nature of the dependency that exists between this test case and each successor test case.
 
 |**Test Case ID**|**Test Case Name**|**Dependency**|
 | :- | :- | :- |
 |None|None|None|
 ||||
-1. # **Outcome**
-   1. ## ***Expected outcome***
+1.  **Outcome**
+   1.  ***Expected outcome***
 The expected outcomes from these tests are that no tests fail.
-1. ## ***Evaluation Criteria***
+1.  ***Evaluation Criteria***
 When using JUnit [1] and VS Code [2] the tests are shown either red (for fail) or green (for passed). When a test fails an error code is shown so that the tester can use that information for debugging what went wrong. 
 
 **Appendix A - References**
@@ -493,15 +493,15 @@ When using JUnit [1] and VS Code [2] the tests are shown either red (for fail) o
 |20/04/2022|1.0|Ville Vik||
 |19/05/2022|1.1|Ville Vik||
 
-1. # **Introduction**
-   1. ## ***Document Purpose***
+1.  **Introduction**
+   1.  ***Document Purpose***
 The primary objectives of the IoT-module Test Case are to provide a specification of all aspects of this test case including:
 
 - Purpose and scope of the test case
 - Test inputs and outputs
 - Test procedures and constraints
 - Expected outcome and associated evaluation criteria.
-  1. ## ***Document Scope***
+  1.  ***Document Scope***
 The scope of this document is limited to consideration of:
 
 - Documentation of this specific test case.
@@ -510,7 +510,7 @@ This scope of this document does not include consideration of:
 
 - Other test cases, except to define the dependencies this test case
 - Test results relating to test executions that utilize this test case.
-  1. ## ***Document Overview***
+  1.  ***Document Overview***
 This document contains the following sections:
 
 - **Identification** **and Coverage**
@@ -523,15 +523,15 @@ This document contains the following sections:
 - **Dependencies** – dependencies that exist between this test case and other test cases, including predecessor cases that must be executed prior to this test case
 - **Outcome** – the expected outcome (Pass or Fail) and the criteria for objectively assessing the actual outcome.
 - **References** – provides full reference details for all documents, white papers and books referenced by this document.
-1. # **Identification and Coverage**
-   1. ## ***Identification***
+1.  **Identification and Coverage**
+   1.  ***Identification***
 This section provides headline information that uniquely identifies the Test Case.
 
 |**Test Case Identifier**|4|
 | :- | :- |
 |**Test Case Name**|IoT module|
 |**Test Case Purpose**|Make sure that the Azure database gets valid data from the IoT device|
-1. ## ***Coverage***
+1.  ***Coverage***
 The table below specifies the scope coverage for the test case in terms of:
 
 - Scope Type – type of scope item, such as Use-Case Flow, Supplementary Requirement, Subsystem, Component etc.
@@ -546,20 +546,20 @@ The table below specifies the scope coverage for the test case in terms of:
 |format|format|The device successfully sends data to Azure in the right format|
 |location|location|Testing that the physical positioning of the device is good and consistent|
 |pipeline|Stream Analytics Job|Turning the CSV into SQL for the database|
-1. # **Input Specifications**
+1.  **Input Specifications**
 The input data used are the readings that the sensor picks up for the sensor reading test and the format test, also for the location to verify the data. For the connection ones, azure provides a connection string for the IoT hub and for connecting to the sensor the script needs the I2C address. 
-1. # **Output Specifications**
+1.  **Output Specifications**
 The output when all the tests are done should be data in a CSV format that is ready for the pipeline to the database. The output can be monitored in either the Stream Analytics job or the Visual Studio Code extension for Azure IoT-hub. For the stream analytics job the data can be reviewed in the SQL database.
-1. # **Constraints**
-   1. ## ***Environmental Needs***
+1.  **Constraints**
+   1.  ***Environmental Needs***
 When testing that the data is good enough to make predictions on, the device needs a location to be at, preferably with perfect conditions. The Raspberry Pi also needs to work properly with respect to power, internet and the connection to the sensor.
-1. ## ***Applicable Releases***
+1.  ***Applicable Releases***
 From the first release where current data is available for the product.
-1. ## ***Preconditions***
+1.  ***Preconditions***
 To properly test the connection to Azure and send data to the cloud the device is required to have an internet connection. The data has to be read from the same location from the moment it starts sending data to the database all the way to the end. 
-1. ## ***Postconditions***
+1.  ***Postconditions***
 The script will run at all times picking up data once every second and then send data to Azure once an hour. 
-1. # **Test Procedure**
+1.  **Test Procedure**
 The first step once the Raspberry Pi is up and running, has the I2C open for reading,  and the sensor is connected to the GPIO ports, is to check that the device can recognise the sensor on the right I2C-address. This is done through either a terminal command or via the sensor library in python which has the possible addresses as values( for example I2C\_ADDR\_PRIMARY). 
 
 Once we can initialize an instance of the sensor in python we can test the data coming from the sensor by printing it to the terminal. Once we verify that the data is somewhat close to reality we can move on. 
@@ -568,25 +568,25 @@ The next step is initializing a connection to the Azure IoT hub, which is done t
 
 Moreover, the Azure modules have built-in functions for testing the connections and also testing the query in the Stream Analytics job for transferring the data. 
 
-1. # **Dependencies**
-   1. ## ***Predecessors***
+1.  **Dependencies**
+   1.  ***Predecessors***
 The table below lists all the Test Cases that must be run prior to this test case and specifies the nature of the dependency that exists between this test case and each predecessor test case.
 
 |**Test Case ID**|**Test Case Name**|**Dependency**|
 | :- | :- | :- |
 ||||
 ||||
-1. ## ***Successors***
+1.  ***Successors***
 The table below lists all the Test Cases that must be run after this test case and specifies the nature of the dependency that exists between this test case and each successor test case.
 
 |**Test Case ID**|**Test Case Name**|**Dependency**|
 | :- | :- | :- |
 ||||
 ||||
-1. # **Outcome**
-   1. ## ***Expected outcome***
+1.  **Outcome**
+   1.  ***Expected outcome***
 All tests succeed. Weather data in the Azure SQL database.
-1. ## ***Evaluation Criteria***
+1.  ***Evaluation Criteria***
 When a test fails, we need to investigate why the test failed. Is the test wrongfully written or is there another error to search for? No data will be provided to the SQL database if a test fails. 
 
 **Appendix A - References**
