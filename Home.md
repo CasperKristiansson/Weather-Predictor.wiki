@@ -15,3 +15,6 @@
 ## Iterations
 * [Iteration 1](https://github.com/CasperKristiansson/Weather-Predictor/wiki/Iteration-1)
 * [Iteration 2](https://github.com/CasperKristiansson/Weather-Predictor/wiki/Iteration-2)
+* [Iteration 3](https://github.com/CasperKristiansson/Weather-Predictor/wiki/Iteration-3)
+* [Iteration 4](https://github.com/CasperKristiansson/Weather-Predictor/wiki/Iteration-4)
+* [Iteration 5](https://github.com/CasperKristiansson/Weather-Predictor/wiki/Iteration-5)
