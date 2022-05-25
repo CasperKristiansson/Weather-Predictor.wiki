@@ -1,5 +1,3 @@
-# Iteration 3
-
 ## Iteration Plan
 https://docs.google.com/document/d/1DZ6wDOuC0nG2eSJGeRjeGH7BZ2YR51Lr/edit?usp=sharing&ouid=105712732762355947213&rtpof=true&sd=true
 
