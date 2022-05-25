@@ -7,7 +7,6 @@
 * [Project Definition](https://github.com/CasperKristiansson/Weather-Predictor/wiki/Project-Definition)
 * [Vision](https://github.com/CasperKristiansson/Weather-Predictor/wiki/Vision)
 * [Component Description](https://github.com/CasperKristiansson/Weather-Predictor/wiki/Component-Description)
-
 * [Architecture](https://github.com/CasperKristiansson/Weather-Predictor/wiki/Architecture)
 * [Design and development plan](https://github.com/CasperKristiansson/Weather-Predictor/wiki/Design-and-development)
 * [Test plan](https://github.com/CasperKristiansson/Weather-Predictor/wiki/Test-plan)
