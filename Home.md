@@ -9,6 +9,7 @@
 * [Design and development plan](https://github.com/CasperKristiansson/Weather-Predictor/wiki/Design-and-development)
 * [Test plan](https://github.com/CasperKristiansson/Weather-Predictor/wiki/Test-plan)
 * [Requirement](https://github.com/CasperKristiansson/Weather-Predictor/wiki/Requirement)
+* [Component Description](https://github.com/CasperKristiansson/Weather-Predictor/wiki/Component-Description)
 ## Iterations
 * [Iteration 1](https://github.com/CasperKristiansson/Weather-Predictor/wiki/Iteration-1)
 * [Iteration 2](https://github.com/CasperKristiansson/Weather-Predictor/wiki/Iteration-2)
