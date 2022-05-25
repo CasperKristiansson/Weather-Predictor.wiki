@@ -10,7 +10,7 @@ The purpose of the first iteration is to come up with an idea for what the proje
 ## Iteration Plan
 https://docs.google.com/document/d/1-Hg4fORl-YOJACzTcqtTxg5FL2-xfQMD/edit?usp=sharing&ouid=105712732762355947213&rtpof=true&sd=true
 
-## Retrospektiv
+## Retrospective
 https://docs.google.com/document/d/1fMTliiZL-FohHp9iKavxPpvERBjEiUZoj5zrIfIFhTk/edit?usp=sharing
 
 ## Presentation
