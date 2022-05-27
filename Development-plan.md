@@ -1,6 +1,6 @@
 # Design and development
 ## Objective
-Our objective is to create the best product as possible. We need good engineering practises and dicipline to write secure, maintainable and dependable code. There are risks if this is not followed such as the code is not secure, maintainable or dependable at all.
+Our objective is to create the best product as possible. We need good engineering practises and dicipline to write secure, maintainable and dependable code. There are risks that the software does not work as intended if the code is not secure, maintainable or dependable.
 ## Practice
 * Incremental development
 ## Design
