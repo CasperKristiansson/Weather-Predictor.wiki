@@ -14,6 +14,8 @@
 ### Suggestions
 * ...
 ## Responsibilites
-* Fredrik Lundström, webpage (example)
-* Not decided yet
+* Fredrik Lundström, REST API server.
+* Casper Kristiansson, Machine Learning.
+* IoT Raspberry Pi, Ville Vik.
+* Webpage React web application, Philip Hägg, Daniel Chouster, Fredrik Janetzky.
 
