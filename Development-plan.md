@@ -1,8 +1,6 @@
 # Design and development
 ## Objective
-State the aims of the approach being taken.  Are there specific risks or previously 
-identified weaknesses that are being addressed? Is the approach trialing something 
-new?
+Our objective is to create the best product as possible. We need good engineering practises and dicipline to write secure, maintainable and dependable code. There are risks if this is not followed such as the code is not secure, maintainable or dependable at all.
 ## Practice
 * Incremental development
 ## Design
