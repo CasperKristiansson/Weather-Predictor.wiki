@@ -15,7 +15,7 @@ Our objective is to create the best product as possible. We need good engineerin
 ## Development
 * Webpage will be developed in Javascript, HTML and CSS with Node.js, specifically React.
 * Machine Learning will be built with python.
-* REST API server will be built with Java.
+* REST API server will be built with Java according to Model-View-Controller patter (View in this case is the webpage).
 * Raspberry Pi component will be built with python.
 ### Suggestions
 * No suggestions needed. Everything done.
