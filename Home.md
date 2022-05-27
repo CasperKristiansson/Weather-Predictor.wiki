@@ -8,7 +8,7 @@
 * [Vision](https://github.com/CasperKristiansson/Weather-Predictor/wiki/Vision)
 * [Component Description](https://github.com/CasperKristiansson/Weather-Predictor/wiki/Component-Description)
 * [Architecture](https://github.com/CasperKristiansson/Weather-Predictor/wiki/Architecture)
-* [Design And Development Plan](https://github.com/CasperKristiansson/Weather-Predictor/wiki/Design-and-development)
+* [Design And Development Plan](https://github.com/CasperKristiansson/Weather-Predictor/wiki/Development-plan)
 * [Test Cases](https://github.com/CasperKristiansson/Weather-Predictor/wiki/Test-Cases)
 * [Requirement](https://github.com/CasperKristiansson/Weather-Predictor/wiki/Requirement)
 * [Sustainability Development Description](https://github.com/CasperKristiansson/Weather-Predictor/wiki/Sustainability-Development-Description)
