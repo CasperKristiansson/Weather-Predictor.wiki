@@ -12,7 +12,7 @@
 * REST API server will be built with Java.
 * Raspberry Pi component will be built with python.
 ### Suggestions
-* ...
+* No suggestions needed. Everything done.
 ## Responsibilites
 * Fredrik Lundström, REST API server.
 * Casper Kristiansson, Machine Learning.
