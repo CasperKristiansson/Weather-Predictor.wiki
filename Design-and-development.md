@@ -24,4 +24,6 @@ new?
 * Casper Kristiansson, Machine Learning.
 * IoT Raspberry Pi, Ville Vik.
 * Webpage React web application, Philip Hägg, Daniel Chouster, Fredrik Janetzky.
+## Schedule
+* Scheduling will be done on project [Trello](https://trello.com/b/GjxWqOca/ii1302-group-project)
 
