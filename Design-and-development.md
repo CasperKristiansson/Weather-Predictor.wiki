@@ -10,6 +10,7 @@
 * Webpage will be developed in Javascript, HTML and CSS with Node.js, specifically React.
 * Machine Learning will be built with python.
 * REST API server will be built with Java.
+* Raspberry Pi component will be built with python.
 ### Suggestions
 * ...
 ## Responsibilites
