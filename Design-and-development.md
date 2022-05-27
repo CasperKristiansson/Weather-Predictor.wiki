@@ -7,7 +7,7 @@
 ### Suggestions
 * ...
 ## Development
-* Webpage will be developed in Javascript, HTML and CSS.
+* Webpage will be developed in Javascript, HTML and CSS with Node.js, specifically React.
 * Machine Learning will be built with python.
 * Server will be built with Java.
 ### Suggestions
