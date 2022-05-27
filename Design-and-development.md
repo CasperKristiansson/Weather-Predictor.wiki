@@ -4,7 +4,7 @@ State the aims of the approach being taken.  Are there specific risks or previou
 identified weaknesses that are being addressed? Is the approach trialing something 
 new?
 ## Practice
-* Incremental development process.
+* Incremental development.
 ## Design
 * [Design](https://www.figma.com/file/DFMW7iXLObgbXuTnNe3vxH/Weatherbrain?node-id=0%3A1)
 ## Frameworks
