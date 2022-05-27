@@ -11,7 +11,7 @@ new?
 * Tensorflow for Machine Learning.
 * No specific framework needed for IoT module.
 ### Suggestions
-* ...
+* No suggestions needed. Everything done.
 ## Development
 * Webpage will be developed in Javascript, HTML and CSS with Node.js, specifically React.
 * Machine Learning will be built with python.
