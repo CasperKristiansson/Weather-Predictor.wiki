@@ -2,7 +2,7 @@
 ## Objective
 Our objective is to create the best product as possible. We need good engineering practises and dicipline to write secure, maintainable and dependable code. There are risks that the software does not work as intended if the code is not secure, maintainable or dependable.
 ## Practice
-* Incremental development
+* Unified process with Incremental development
 ## Design
 * [Design](https://www.figma.com/file/DFMW7iXLObgbXuTnNe3vxH/Weatherbrain?node-id=0%3A1)
 ## Frameworks
