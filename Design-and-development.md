@@ -2,8 +2,10 @@
 ## Design
 * [Design](https://www.figma.com/file/DFMW7iXLObgbXuTnNe3vxH/Weatherbrain?node-id=0%3A1)
 ## Frameworks
-* [Microsoft Azure](https://portal.azure.com/#home)
-* React / Node.js
+* [Microsoft Azure](https://portal.azure.com/#home) as cloud service.
+* React / Node.js for web application.
+* Tensorflow for Machine Learning.
+* No specific framework needed for IoT module.
 ### Suggestions
 * ...
 ## Development
