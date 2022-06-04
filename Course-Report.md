@@ -258,7 +258,7 @@ project team should discuss the results and this would hopefully lead to
 the best project methodology for their project.
 
 ![Examination method for "What is a good project methodology in smaller
-IT-projects?"\[4\]](projektmetoder.png)
+IT-projects?"\[4\]](https://github.com/CasperKristiansson/Weather-Predictor/blob/main/wiki-files/projektmetoder.png)
 
 A sub-project is part of a bigger project. Dividing the project into
 sub-project are done when it is considered easier to divide the larger
@@ -306,7 +306,7 @@ creating a universal methodology concept language allows project teams
 and companies to create their own methodology and share it with others
 in a understandable and adaptive way.
 
-![Concepts](begrepp.png)
+![Concepts](https://github.com/CasperKristiansson/Weather-Predictor/blob/main/wiki-files/begrepp.png)
 
 #### Method 3: Methodology Categorization
 (Casper K) As we know and have learnt, there exist hundreds if not thousands of
@@ -503,7 +503,7 @@ what have been great and terrible during this iteration. By doing this
 the team was able to discover the weaknesses in the project structure
 and was able to improve upon those weaknesses.
 
-![Scrum activities\[16\]](Scrum%20Activities.png)
+![Scrum activities\[16\]](https://github.com/CasperKristiansson/Weather-Predictor/blob/main/wiki-files/Scrum%20Activities.png)
 
 The general project methodology that was used for the project is unified
 process \[17\]. The approach builds upon four separate phases:
@@ -1070,7 +1070,7 @@ After each iteration is finished the process goes through a cycle of
 feedback which is improved in the following iteration. This way the
 system becomes incrementally better from the previous version.
 
-![The Unified Process lifecycle \[29\]](Unified%20Process.png)
+![The Unified Process lifecycle \[29\]](https://github.com/CasperKristiansson/Weather-Predictor/blob/main/wiki-files/Unified%20Process.png)
 
 The first phase, inception, is usually the shortest phase of the
 project. The period is used to establish the project idea by creating a
